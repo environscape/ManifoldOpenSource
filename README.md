@@ -58,8 +58,11 @@ Since the Europi and Ornament & Crime were not designed for the Manifold firmwar
 Manifold的操作逻辑基于12个并列的内部调制模块与对应的参数；您可以自由路由这些内部模块之间的调制关系以及物理输入输出接口；每个内部模块包含三个参数，两个输入，一个输出。
 Manifold is built around 12 parallel internal modulation modules, each with its own set of parameters. You can freely patch the modulation between these internal modules as well as to the physical inputs and outputs. Every internal module has three parameters, two inputs, and one output.
 
-![Manifold原版简介](Manifold_Structure.png)
-![Manifold原版预览](Manifold_Appearance.png)
+<p align="center">
+  <img src="Manifold_Structure.png" alt="Manifold原版简介"><br>
+  <img src="Manifold_Appearance.png" alt="Manifold原版预览" width="180">
+</p>
+
 - [Manifold原版说明书 / Manifold manual](https://environscape.github.io/CodingInspire/support/manual/Manifold_manual.html)
 
 ## 关于编码灵感模块化
@@ -71,3 +74,12 @@ Coding Inspire Modular pushes the boundaries of sound creation with innovative t
 - [前往官网 / Visit the website](https://environscape.github.io/CodingInspire)
 - [淘宝了解 / Browse on Taobao](https://m.tb.cn/h.SQfZFM67ZAOsRs2)
 - [Perfect Circuit 完美电路商店 / Perfect Circuit store](https://www.perfectcircuit.com/coding-inspire-modular)
+
+## 联系我们 / Contact us
+反馈问题或建议，欢迎邮件联系：
+For questions or feedback, please email us:
+
+- [lechenggood@foxmail.com](mailto:lechenggood@foxmail.com)
+
+
+
