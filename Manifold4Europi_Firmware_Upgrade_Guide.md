@@ -8,11 +8,17 @@
 
 ## 二、下载升级文件
 
-<https://environscape.github.io/CodingInspire/support/firmware/Manifold4Europi_v1.1.uf2>
+[Manifold4Europi_v1.1.uf2](Manifold4Europi_v1.1.uf2)（本地文件）
 
-下载后得到 `Manifold4Europi_v1.1.uf2`，放桌面即可。
+在线下载：<https://environscape.github.io/CodingInspire/support/firmware/Manifold4Europi_v1.1.uf2>
 
-## 三、升级步骤
+下载后放桌面即可。
+
+## 三、操作示意图
+
+![Manifold4Europi 操作示意图](Manifold4Europi.png)
+
+## 四、升级步骤
 
 1. 先拔掉模块上的 USB 线。
 2. 按住模块背面 Pico 上的 **BOOT** 键不放。
@@ -21,7 +27,7 @@
 5. 把 `Manifold4Europi_v1.1.uf2` 拖进这个磁盘。
 6. 磁盘会自动消失，模块自动重启。等 1 分钟后拔掉 USB，升级完成。
 
-## 四、常见问题
+## 五、常见问题
 
 | 问题 | 怎么办 |
 | --- | --- |
@@ -42,11 +48,17 @@
 
 ## 2. Download the Update File
 
-<https://environscape.github.io/CodingInspire/support/firmware/Manifold4Europi_v1.1.uf2>
+[Manifold4Europi_v1.1.uf2](Manifold4Europi_v1.1.uf2) (local file)
 
-After downloading you will get `Manifold4Europi_v1.1.uf2`. Just put it on your desktop.
+Online download: <https://environscape.github.io/CodingInspire/support/firmware/Manifold4Europi_v1.1.uf2>
 
-## 3. Upgrade Steps
+Just put it on your desktop after downloading.
+
+## 3. Operation Diagram
+
+![Manifold4Europi Operation Diagram](Manifold4Europi.png)
+
+## 4. Upgrade Steps
 
 1. First unplug the USB cable from the module.
 2. Press and hold the **BOOT** button on the Pico on the back of the module.
@@ -55,7 +67,7 @@ After downloading you will get `Manifold4Europi_v1.1.uf2`. Just put it on your d
 5. Drag `Manifold4Europi_v1.1.uf2` into that drive.
 6. The drive will disappear automatically and the module will restart. After about 1 minute, unplug the USB cable and the upgrade is complete.
 
-## 4. FAQ
+## 5. FAQ
 
 | Question | What to do |
 | --- | --- |

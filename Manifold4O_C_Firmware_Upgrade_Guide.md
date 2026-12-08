@@ -10,9 +10,11 @@
 
 ## 二、下载升级文件
 
-<https://environscape.github.io/CodingInspire/support/firmware/Manifold4O_C_v1.1.hex>
+[Manifold4O_C_v1.1.hex](Manifold4O_C_v1.1.hex)（本地文件）
 
-下载后得到 `Manifold4O_C_v1.1.hex`，放桌面即可。
+在线下载：<https://environscape.github.io/CodingInspire/support/firmware/Manifold4O_C_v1.1.hex>
+
+下载后放桌面即可。
 
 ## 三、下载 Teensy Loader
 
@@ -20,7 +22,17 @@
 
 打开页面，下载 **Teensy Loader Program**，得到 `teensy.exe`。
 
-## 四、升级步骤
+## 四、操作示意图
+
+**O_C（完整尺寸）**
+
+![Manifold4O_C 操作示意图](Manifold4O_C.png)
+
+**uO_C（小型版本）**
+
+![Manifold4uO_C 操作示意图](Manifold4uO_C.png)
+
+## 五、升级步骤
 
 1. 双击 `teensy.exe`。
 2. 菜单 `File > Open`，选中刚下载的 `.hex` 文件。
@@ -33,7 +45,7 @@
 
 刷完拔掉 USB 线即可。
 
-## 五、常见问题
+## 六、常见问题
 
 | 问题 | 怎么办 |
 | --- | --- |
@@ -57,9 +69,11 @@ This document explains how to upgrade the O_C module to **Manifold4O_C v1.1** fi
 
 ## 2. Download the Update File
 
-<https://environscape.github.io/CodingInspire/support/firmware/Manifold4O_C_v1.1.hex>
+[Manifold4O_C_v1.1.hex](Manifold4O_C_v1.1.hex) (local file)
 
-After downloading you will get `Manifold4O_C_v1.1.hex`. Just put it on your desktop.
+Online download: <https://environscape.github.io/CodingInspire/support/firmware/Manifold4O_C_v1.1.hex>
+
+Just put it on your desktop after downloading.
 
 ## 3. Download Teensy Loader
 
@@ -67,7 +81,17 @@ After downloading you will get `Manifold4O_C_v1.1.hex`. Just put it on your desk
 
 Open the page and download the **Teensy Loader Program** to get `teensy.exe`.
 
-## 4. Upgrade Steps
+## 4. Operation Diagram
+
+**O_C (full size)**
+
+![Manifold4O_C Operation Diagram](Manifold4O_C.png)
+
+**uO_C (small version)**
+
+![Manifold4uO_C Operation Diagram](Manifold4uO_C.png)
+
+## 5. Upgrade Steps
 
 1. Double-click `teensy.exe`.
 2. Go to the menu `File > Open` and select the `.hex` file you just downloaded.
@@ -80,7 +104,7 @@ Open the page and download the **Teensy Loader Program** to get `teensy.exe`.
 
 When flashing is done, just unplug the USB cable.
 
-## 5. FAQ
+## 6. FAQ
 
 | Question | What to do |
 | --- | --- |
